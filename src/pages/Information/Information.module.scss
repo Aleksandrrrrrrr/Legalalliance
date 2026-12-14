@@ -1,0 +1,91 @@
+.rules {
+   background-color: #252525;
+ 
+   .container {
+     max-width: 1200px;
+     width: 100%;
+     margin: 0 auto;
+     padding: 95px 0;
+ 
+     .title {
+       text-align: center;
+       color: #c29032;
+       margin-bottom: 30px;
+       font-size: 64px;
+       line-height: 1.2;
+       font-weight: 600;
+       font-family: Bahnschrift, sans-serif;
+       text-transform: uppercase;
+ 
+       .accent {
+         color: #fff;
+       }
+     }
+ 
+     .block_1 {
+       display: flex;
+       max-width: 140px;
+       width: 100%;
+       height: 6px;
+       margin: 0 auto 70px;
+ 
+       .box {
+         width: 50%;
+ 
+         &:nth-child(1) {
+           background-color: #fff;
+         }
+ 
+         &:nth-child(2) {
+           background-color: #c29032;
+         }
+       }
+     }
+ 
+     .block_2 {
+       display: flex;
+       justify-content: center;
+       align-items: flex-start;
+       flex-wrap: wrap;
+       gap: 15px;
+       row-gap: 50px;
+ 
+       .box {
+         max-width: 370px;
+         width: 100%;
+         display: flex;
+         flex-direction: column;
+         gap: 45px;
+ 
+         .subtitle {
+           font-size: 20px;
+           line-height: 1.5;
+           color: #c29032;
+           font-weight: 400;
+           font-family: "Bahnschrift", sans-serif;
+           text-transform: uppercase;
+         }
+ 
+         .text {
+           font-size: 16px;
+           line-height: 1.71;
+           color: #fff;
+           font-weight: 400;
+         }
+ 
+         .ul {
+           display: flex;
+           flex-direction: column;
+           gap: 10px;
+ 
+           .li {
+             font-size: 16px;
+             line-height: 1.71;
+             color: #fff;
+             font-weight: 400;
+           }
+         }
+       }
+     }
+   }
+ }
